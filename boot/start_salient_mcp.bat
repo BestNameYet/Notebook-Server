@@ -6,7 +6,6 @@ setlocal EnableDelayedExpansion
 :: Single Source of Truth Alignment: server_config.json
 :: Expected Script Dir (Windows): C:\Users\samue\Documents\GitHub\Notebook-Server\src
 :: Expected Script Dir (WSL2):    /mnt/c/Users/samue/Documents/GitHub/Notebook-Server/src
-:: Target Python Binary:          /home/samue/local-mcp-server/.venv/bin/python
 :: ==============================================================================
 
 echo =====================================================================
